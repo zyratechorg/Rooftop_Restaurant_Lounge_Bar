@@ -639,29 +639,32 @@ textarea.form-control-luxury {
 }
 
 /* Date & Time Picker Icon High Contrast in Dark Mode */
+
+/* colour-scheme: dark tells the browser to render the native widget in a light/gold tone */
+#bookDate,
+#historyDateFilter,
 [data-theme="dark"] input[type="date"],
 [data-theme="dark"] input[type="time"],
-[data-theme="dark"] input[type="datetime-local"],
-input[type="date"].form-control-luxury,
-#historyDateFilter {
+[data-theme="dark"] input[type="datetime-local"] {
   color-scheme: dark;
 }
 
+/* Gold-tinted calendar icon – visible on the dark input background */
+#bookDate::-webkit-calendar-picker-indicator,
+#historyDateFilter::-webkit-calendar-picker-indicator,
 [data-theme="dark"] input[type="date"]::-webkit-calendar-picker-indicator,
 [data-theme="dark"] input[type="time"]::-webkit-calendar-picker-indicator,
-[data-theme="dark"] input[type="datetime-local"]::-webkit-calendar-picker-indicator,
-input[type="date"].form-control-luxury::-webkit-calendar-picker-indicator,
-#historyDateFilter::-webkit-calendar-picker-indicator {
-  filter: invert(88%) sepia(21%) saturate(948%) hue-rotate(352deg) brightness(96%) contrast(92%);
+[data-theme="dark"] input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  filter: invert(88%) sepia(21%) saturate(948%) hue-rotate(352deg) brightness(110%) contrast(95%);
   cursor: pointer;
-  opacity: 0.9;
+  opacity: 1;
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
+#bookDate::-webkit-calendar-picker-indicator:hover,
+#historyDateFilter::-webkit-calendar-picker-indicator:hover,
 [data-theme="dark"] input[type="date"]::-webkit-calendar-picker-indicator:hover,
-[data-theme="dark"] input[type="time"]::-webkit-calendar-picker-indicator:hover,
-input[type="date"].form-control-luxury::-webkit-calendar-picker-indicator:hover,
-#historyDateFilter::-webkit-calendar-picker-indicator:hover {
+[data-theme="dark"] input[type="time"]::-webkit-calendar-picker-indicator:hover {
   opacity: 1;
   transform: scale(1.12);
 }
@@ -958,6 +961,88 @@ input[type="date"].form-control-luxury::-webkit-calendar-picker-indicator:hover,
     font-size: 0.75rem !important;
     min-width: 32px !important;
   }
+}
+
+@media (max-width: 576px) {
+  .dashboard-topbar {
+    padding: 0.65rem 0.75rem !important;
+    gap: 0.4rem !important;
+    min-height: 56px !important;
+  }
+  .dash-topbar-left {
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+    gap: 0.5rem !important;
+  }
+  .dash-topbar-left > div {
+    min-width: 0 !important;
+    overflow: hidden !important;
+  }
+  .dash-topbar-eyebrow {
+    display: none !important;
+  }
+  .dashboard-topbar h1,
+  #dashboardCurrentViewTitle {
+    font-size: 0.95rem !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    line-height: 1.2 !important;
+  }
+  .dash-topbar-right {
+    flex-shrink: 0 !important;
+    gap: 0.35rem !important;
+  }
+  .dashboard-topbar .icon-btn {
+    width: 30px !important;
+    height: 30px !important;
+    min-width: 30px !important;
+    font-size: 0.72rem !important;
+    padding: 0 !important;
+  }
+  .dash-topbar-cta {
+    padding: 0.4rem 0.65rem !important;
+    font-size: 0.68rem !important;
+    letter-spacing: 0.05em !important;
+    white-space: nowrap !important;
+    border-radius: 2px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .dashboard-topbar {
+    padding: 0.55rem 0.5rem !important;
+    gap: 0.25rem !important;
+  }
+  .dash-topbar-left {
+    gap: 0.35rem !important;
+  }
+  .dashboard-topbar h1,
+  #dashboardCurrentViewTitle {
+    font-size: 0.88rem !important;
+  }
+  .dash-topbar-right {
+    gap: 0.25rem !important;
+  }
+  .dashboard-topbar .icon-btn {
+    width: 28px !important;
+    height: 28px !important;
+    min-width: 28px !important;
+    font-size: 0.68rem !important;
+  }
+  .dash-topbar-cta {
+    padding: 0.35rem 0.5rem !important;
+    font-size: 0.65rem !important;
+  }
+  .dash-topbar-cta .dash-btn-text-full {
+    display: none !important;
+  }
+  .dash-topbar-cta .dash-btn-text-short {
+    display: inline !important;
+  }
+}
+
+@media (max-width: 767.98px) {
   .kpi-grid {
     grid-template-columns: 1fr;
   }

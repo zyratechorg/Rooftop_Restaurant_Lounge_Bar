@@ -195,7 +195,7 @@
       category: 'Main Course',
       price: 1180,
       veg: true,
-      image: 'https://images.unsplash.com/photo-1621996346565-e3d5d6281298?auto=format&fit=crop&w=900&q=80',
+      image: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80',
       desc: 'Hand-rolled artisanal tagliolini in a velvety saffron-garlic emulsion topped with toasted pangrattato.'
     },
     {

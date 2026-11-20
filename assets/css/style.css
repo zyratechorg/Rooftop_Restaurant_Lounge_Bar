@@ -551,11 +551,13 @@ img {
   color: var(--champagne-gold);
 }
 
-.btn-header-reserve {
+.btn-header-reserve,
+.btn-header-login {
   padding: 0.65rem 1.15rem;
   font-size: 0.72rem;
   white-space: nowrap;
   letter-spacing: 0.12em;
+  gap: 0.45rem;
 }
 
 /* Mobile Hamburger & Slide-out Drawer */
@@ -1416,6 +1418,86 @@ img {
 /* ==========================================================================
    EVENTS & WEEKLY SCHEDULE
    ========================================================================== */
+/* Section 2 (Featured Event) Parallel CTA Alignment & High-Contrast */
+#featured-event .featured-event-cta-group {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 1rem !important;
+}
+
+#featured-event .featured-event-cta-group .btn-gold,
+#featured-event .featured-event-cta-group .btn-outline-gold {
+  width: auto !important;
+  min-width: 180px !important;
+  max-width: 100% !important;
+  min-height: 50px !important;
+  padding: 0.85rem 1.6rem !important;
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+  flex: 0 1 auto !important;
+}
+
+#featured-event .btn-gold {
+  background-color: var(--champagne-gold) !important;
+  color: var(--deep-black) !important;
+  border: 1.5px solid var(--champagne-gold) !important;
+}
+
+#featured-event .btn-outline-gold {
+  background-color: rgba(13, 14, 17, 0.85) !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid #D6B878 !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6) !important;
+}
+
+#featured-event .btn-outline-gold:hover,
+#featured-event .btn-outline-gold:focus-visible {
+  background-color: #D6B878 !important;
+  color: #0D0E11 !important;
+  border-color: #D6B878 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(214, 184, 120, 0.28);
+}
+
+[data-theme="light"] #featured-event .btn-outline-gold {
+  background-color: #FFFFFF !important;
+  color: #15171C !important;
+  border: 1.5px solid #846422 !important;
+  text-shadow: none !important;
+}
+
+[data-theme="light"] #featured-event .btn-outline-gold:hover,
+[data-theme="light"] #featured-event .btn-outline-gold:focus-visible {
+  background-color: #846422 !important;
+  color: #FFFFFF !important;
+  border-color: #846422 !important;
+}
+
+@media (max-width: 480px) {
+  #featured-event .featured-event-cta-group {
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 0.5rem !important;
+  }
+  #featured-event .featured-event-cta-group .btn-gold,
+  #featured-event .featured-event-cta-group .btn-outline-gold {
+    min-width: 135px !important;
+    padding: 0.75rem 0.75rem !important;
+    font-size: 0.7rem !important;
+    letter-spacing: 0.08em !important;
+    flex: 1 1 calc(50% - 0.5rem) !important;
+  }
+}
+
 .event-poster-card {
   background-color: var(--card-bg);
   border: 1px solid var(--border-color);
@@ -1918,7 +2000,8 @@ main {
     font-size: 0.7rem;
     letter-spacing: 0.1em;
   }
-  .btn-header-reserve {
+  .btn-header-reserve,
+  .btn-header-login {
     padding: 0.6rem 0.95rem;
     font-size: 0.68rem;
   }
@@ -2023,8 +2106,6 @@ main {
   .hero-editorial-left .btn-outline-gold,
   .hero-cinematic .btn-gold,
   .hero-cinematic .btn-outline-gold,
-  #featured-event .btn-gold,
-  #featured-event .btn-outline-gold,
   #hospitality-experience .btn-gold,
   #hospitality-experience .btn-outline-gold,
   #final-reservation-cta .btn-gold,
@@ -2044,19 +2125,12 @@ main {
     text-align: center !important;
     box-sizing: border-box !important;
   }
-  #featured-event .btn-gold,
-  #featured-event .btn-outline-gold {
-    width: 240px !important;
-    max-width: 100% !important;
-    min-width: 0 !important;
-  }
   .hero-cta-group {
     flex-direction: column !important;
     align-items: center !important;
   }
   .hero-cinematic .hero-cta-group,
   .hero-editorial-left .hero-cta-group,
-  #featured-event .hero-cta-group,
   #hospitality-experience .hero-cta-group {
     align-items: flex-start !important;
   }
